@@ -23,7 +23,13 @@ Other tools may be needed depending the algorithm used, the complete algorithms 
 * **RawFrequency** - requires NLTK python toolkit to be installed in the host system, language agnostic
 * **FreeLing NER** - requires [Freeling](http://nlp.lsi.upc.edu/freeling/) to be installed in the host system, spanish and english
 
-For the **Linking/Disambiguation** to Wikipedia the [Wikiminer](https://github.com/Neuw84/wikipediaminer) is used (**use my fork!!** as it contain bugfixes). For documentation on how to install and work with Wikiminer see the [Wiki](https://github.com/dnmilne/wikipediaminer/wiki). As Wikiminer require a lot of memory resources depending the configuration, Wikiminer can be used in local mode using the API or via Wikiminer REST Services call. If you host by yourself a Wikipedia Miner web instance (for example in a Tomcat server), configure it to allow the use UTF8 encoding in the URLs, allows the compression via zip, and increase the URL max length size in order to avoid problems.
+For the **Linking/Disambiguation** to Wikipedia the [Wikiminer](https://github.com/Neuw84/wikipediaminer) is used (**use my fork!!** as it contain bugfixes). For documentation on how to install and work with Wikiminer see the [Wiki](https://github.com/dnmilne/wikipediaminer/wiki). As Wikiminer require a lot of memory resources depending the configuration, Wikiminer can be used in local mode using the API or via Wikiminer REST Services call. If you host by yourself a Wikipedia Miner web instance (for example in a Tomcat server), configure it to allow the use UTF8 encoding in the URLs, allows the compression via zip, and increase the URL max length size and increase the connection timeout in order to avoid problems. Example of Tomcat Server.xml connector:
+```xml
+   <Connector port="8080" protocol="HTTP/1.1" URIEncoding="UTF-8"  connectionTimeout="20000"                redirectPort="8443"
+ 	       compression="on" compressionMinSize="2048" maxHttpHeaderSize="1048576"		noCompressionUserAgents="gozilla, traviata"
+               compressableMimeType="text/html,text/xml,text/json,text/javascript,text/css,text/plain,
+application/javascript,application/xml,application/xml+xhtml,application/json"/>
+```
 
 A host containing the Wikipedia Miner with Spanish and English dumps can be accessed in [Link](http://galan.ehu.es/wikiminer/) however yo should use it only for small tasks. 
 
