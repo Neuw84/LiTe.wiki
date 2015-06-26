@@ -25,7 +25,12 @@ Other tools may be needed depending the algorithm used, the complete algorithms 
 
 For the **Linking/Disambiguation** to Wikipedia the [Wikiminer](https://github.com/Neuw84/wikipediaminer) is used (**use my fork!!** as it contain bugfixes). For documentation on how to install and work with Wikiminer see the [Wiki](https://github.com/dnmilne/wikipediaminer/wiki). As Wikiminer require a lot of memory resources depending the configuration, Wikiminer can be used in local mode using the API or via Wikiminer REST Services call. 
 
-A host containing the Wikipedia Miner with Spanish and English dumps can be accesed in [Link](http://galan.ehu.es/wikiminer/) however yo should use it only for small tasks. 
+A host containing the Wikipedia Miner with Spanish and English dumps can be accessed in [Link](http://galan.ehu.es/wikiminer/) however yo should use it only for small tasks. 
 
 ##Configuration
+
+The configuration files can be accessed in /resources/lite/configs folder being the one to configure "general.conf"
+
+
+
 
