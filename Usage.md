@@ -2,7 +2,7 @@ You can interact wit LiTe using the API or via the command Line, next both metho
 
 ### Using LiTe through the API: 
 
-Next an example of usage via the API is described (see Example.java int tests package)
+Next an example of usage via the API is described (see **Example.java** int test package)
 
 First a initialization of the EhCache library is made (EhCache library is used to improve performance).
 
@@ -71,5 +71,45 @@ Next we initialize the Wikiminer related classes, that will map, disambiguate an
         helper.openConnection();
 ```
 
-
+Next the Main loop where all the documents stored in a corpus will be processed and its results saved in JSON format
+```java
+  //process all the documents in the corpus
+        while (!corpus.getDocQueue().isEmpty()) {
+            Document doc = corpus.getDocQueue().poll();
+            doc.setSource(Document.SourceType.wikipedia);
+            parser.readSource(doc.getPath());
+            doc.setSentenceList(parser.getSentenceList());
+            doc.setTokenList(parser.getTokenizedSentenceList());
+            System.out.println(doc.getName());
+            runner.runAlgorihms(doc, resources);
+            doc.applyGlobalStopWordList(standardStop);
+            doc.mapThreshold(1.9f, new String[]{"CValue"});
+            doc.mapThreshold(0.00034554f, new String[]{"TFIDF"});
+            doc.removeAndMixTerms();
+            //map document
+            wikimapping.mapCorpus(doc);
+            disambiguator.disambiguateTopics(doc);
+            //we may disambiguate topics that do not disambiguated correctly
+            DuplicateRemoval.disambiguationRemoval(doc);
+            DuplicateRemoval.topicDuplicateRemoval(doc);
+            //obtain the wiki links,labels, etc
+            data.processDocument(doc);
+            //measure domain relatedness
+            relate.relate(doc);
+            //save the results
+            String toJson = Document.getDocumentJson(doc);
+            try {
+                FileUtils.writeStringToFile(new File(doc.getName()), toJson);
+            } catch (IOException ex1) {
+                Logger.getLogger(WikiTerm.class.getName()).log(Level.SEVERE, null, ex1);
+            }
+        }
+```
+When all the work is finished we close the Wikiminer connection and close the EhCache.
+```java
+        //close wikiminer connection and caches
+        helper.closeConnection();
+        cache.dispose();
+        CacheManager.getInstance().shutdown();
+```
 * **TFIDF**: 
