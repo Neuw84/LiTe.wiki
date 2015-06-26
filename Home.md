@@ -1,7 +1,11 @@
-Welcome to the LiTe wiki!
+#Welcome to the LiTe wiki!
 ***
 
-Installation 
+LiTe (Language Independent Term Extraction) is a toolkit for term extraction, disambiguator and linker to Wikipedia in Java8.
+
+##Contents
+[Installation and configuration](https://github.com/Neuw84/LiTe/wiki/Installation-and-configuration)
+
 
 Usage
 
