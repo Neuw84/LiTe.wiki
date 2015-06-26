@@ -10,5 +10,11 @@ Toolkit for term extraction, disambiguator and linker to Wikipedia in Java8.
 * Algorithms Usage
  * [TFIDF](https://github.com/Neuw84/LiTe/wiki/TFIDF)
  * [CValue](https://github.com/Neuw84/LiTe/wiki/CValue)
+* Wikipedia
+ * Mapping terms to Wipedia
+ * Disambiguating terms 
+ * Relate terms 
+* Results
+
 
 
