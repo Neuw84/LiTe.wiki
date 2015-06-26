@@ -23,13 +23,18 @@ Other tools may be needed depending the algorithm used, the complete algorithms 
 * **RawFrequency** - requires NLTK python toolkit to be installed in the host system, language agnostic
 * **FreeLing NER** - requires [Freeling](http://nlp.lsi.upc.edu/freeling/) to be installed in the host system, spanish and english
 
-For the **Linking/Disambiguation** to Wikipedia the [Wikiminer](https://github.com/Neuw84/wikipediaminer) is used (**use my fork!!** as it contain bugfixes). For documentation on how to install and work with Wikiminer see the [Wiki](https://github.com/dnmilne/wikipediaminer/wiki). As Wikiminer require a lot of memory resources depending the configuration, Wikiminer can be used in local mode using the API or via Wikiminer REST Services call. 
+For the **Linking/Disambiguation** to Wikipedia the [Wikiminer](https://github.com/Neuw84/wikipediaminer) is used (**use my fork!!** as it contain bugfixes). For documentation on how to install and work with Wikiminer see the [Wiki](https://github.com/dnmilne/wikipediaminer/wiki). As Wikiminer require a lot of memory resources depending the configuration, Wikiminer can be used in local mode using the API or via Wikiminer REST Services call. If you host by yourself a Wikipedia Miner web instance (for example in a Tomcat server), configure it to allow the use UTF8 encoding in the URLs, allows the compression via zip, and increase the URL max length size in order to avoid problems.
 
 A host containing the Wikipedia Miner with Spanish and English dumps can be accessed in [Link](http://galan.ehu.es/wikiminer/) however yo should use it only for small tasks. 
 
 ##Configuration
 
-The configuration files can be accessed in /resources/lite/configs folder being the one to configure "general.conf"
+The configuration files can be accessed in /resources/lite/configs folder being the one to configure "general.conf":
+* **tmpDir**: the directory where the temporally files will be stored
+* **freeLingDir**: the path where the analyze script of FreeLing is stored (used to interact with FreeLing via external call)
+* **serviceUrl**: the http adress where a Wikiminer web instance can be accessed
+* **maxTopics**: number of topics sent in one Wikiminer service call to be processed at the same time (see your tomcat http url max size to avoid problems if you host your own Wikipedia miner instance)
+* **localMode**: where the Wikiminer will be used using the Java API (Wikiminer is installed in your machine), or via the REST services (Wikiminer may be hosted in other machines)
 
 
 
