@@ -1,5 +1,3 @@
-You can interact wit LiTe using the API or via the command Line, next both methods are explained. 
-
 ### Using LiTe through the API: 
 
 Next an example of usage via the API is described (see **Example.java** int test package)
@@ -112,4 +110,3 @@ When all the work is finished we close the Wikiminer connection and close the Eh
         cache.dispose();
         CacheManager.getInstance().shutdown();
 ```
-* **TFIDF**: 
