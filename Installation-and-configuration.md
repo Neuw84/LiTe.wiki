@@ -2,6 +2,8 @@ Installing LiTe involves some efforts. Before you go to all that effort, we stro
 
 Otherwise, read on...
 
+##Installation
+
 For the **Term Extraction** part LiTe requires depending the algorithms used some tools to be installed in the system. A Tokenizer, POS Tagger and a Chunker will be needed for processing the text depending the chosen algorithms. LiTe provides tools to work with these analyzers: 
 
 * [FreeLing](http://nlp.lsi.upc.edu/freeling/) brigde: tokenizer, pos tagger (english,spanish,...), FreeLing can be used via external call (it must be installed on the host system before use)
@@ -24,4 +26,6 @@ Other tools may be needed depending the algorithm used, the complete algorithms 
 For the **Linking/Disambiguation** to Wikipedia the [Wikiminer](https://github.com/Neuw84/wikipediaminer) is used (**use my fork!!** as it contain bugfixes). For documentation on how to install and work with Wikiminer see the [Wiki](https://github.com/dnmilne/wikipediaminer/wiki). As Wikiminer require a lot of memory resources depending the configuration, Wikiminer can be used in local mode using the API or via Wikiminer REST Services call. 
 
 A host containing the Wikipedia Miner with Spanish and English dumps can be accesed in [Link](http://galan.ehu.es/wikiminer/) however yo should use it only for small tasks. 
+
+##Configuration
 
