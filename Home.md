@@ -4,10 +4,8 @@ LiTe (Language Independent Term Extraction) is a toolkit for term extraction, di
 
 
 ##Contents
-[Installation and configuration](https://github.com/Neuw84/LiTe/wiki/Installation-and-configuration)
-
-
-Usage
+* [Installation and configuration](https://github.com/Neuw84/LiTe/wiki/Installation-and-configuration)
+* [Usage](https://github.com/Neuw84/LiTe/wiki/Usage)
 
 
 
