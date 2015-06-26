@@ -41,7 +41,8 @@ The configuration files can be accessed in /resources/lite/configs folder being 
 * **serviceUrl**: the http adress where a Wikiminer web instance can be accessed
 * **maxTopics**: number of topics sent in one Wikiminer service call to be processed at the same time (see your tomcat http url max size to avoid problems if you host your own Wikipedia miner instance)
 * **localMode**: where the Wikiminer will be used using the Java API (Wikiminer is installed in your machine), or via the REST services (Wikiminer may be hosted in other machines)
-
+* **luceneDir**+(Lang code in upperCase): the directories containing the corpus for the tfidf for each language
+* **tfidfTester** : the directory of whose Lucene index (tfidf corpus will be created)
 
 
 
