@@ -1,4 +1,4 @@
-Installing LiTe involves some efforts. Before you go to all that effort, we strongly recommend you check out the services hosted by us to see if these give you what you need. If your needs are short-term and not too arduous, then you are welcome to just use these.
+Installing LiTe involves some efforts. Before you go to all that effort, we strongly recommend you check out the services hosted by us [Link](http://galan.ehu.es/lidom/) to see if these give you what you need. If your needs are short-term and not too arduous, then you are welcome to just use these.
 
 Otherwise, read on...
 
@@ -8,7 +8,7 @@ For the **Term Extraction** part LiTe requires depending the algorithms used som
 * [Illinois Tools](http://cogcomp.cs.illinois.edu/page/software/): tokenizer, pos tagger, chunker (english), integrated via maven repository (look to the illinois license before use)
 * [IXA-Pipes](http://ixa2.si.ehu.es/ixa-pipes/): provides a Tokenizer(spanish, english), pos tagger (english, spanish), chunker (english), fully integrated with LiTe
 
-The complete algorithms requirements with their language support is detailed next :
+Other tools may be needed depending the algorithm used, the complete algorithms requirements with their language support is detailed next :
 * **TFIDF** - requires a corpus (we use Wikipedia for this), language agnostic
 * **CValue** - requires a POS tagger, english, spanish
 * **Rake** - language agnostic 
