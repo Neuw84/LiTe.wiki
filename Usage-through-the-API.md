@@ -103,10 +103,8 @@ Next the Main loop where all the documents stored in a corpus will be processed 
             }
         }
 ```
-When all the work is finished we close the Wikiminer connection and close the EhCache.
+When all the work is finished we close the Wikiminer connection, the ehcache is closed when the JVM is closed
 ```java
         //close wikiminer connection and caches
         helper.closeConnection();
-        cache.dispose();
-        CacheManager.getCacheManager("ehcacheLitet.xml").shutdown();
 ```
