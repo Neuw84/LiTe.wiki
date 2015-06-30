@@ -1,1 +1,5 @@
-not het
+
+
+````shell
+java -jar LiTe.jar -help
+````
