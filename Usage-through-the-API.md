@@ -108,5 +108,5 @@ When all the work is finished we close the Wikiminer connection and close the Eh
         //close wikiminer connection and caches
         helper.closeConnection();
         cache.dispose();
-        CacheManager.getInstance().shutdown();
+        CacheManager.getCacheManager("ehcacheLitet.xml").shutdown();
 ```
