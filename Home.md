@@ -1,6 +1,6 @@
 
 ##LiTe (Language Independent Term Extraction) 
-Toolkit for term extraction, disambiguator and linker to Wikipedia in Java8.
+Toolkit for term extraction, disambiguator and linker to Wikipedia in Java 8.
 
 ##Contents
 * [Installation and configuration](https://github.com/Neuw84/LiTe/wiki/Installation-and-configuration)
