@@ -94,13 +94,9 @@ Next the Main loop where all the documents stored in a corpus will be processed 
             data.processDocument(doc);
             //measure domain relatedness
             relate.relate(doc);
-            //save the results
-            String toJson = Document.getDocumentJson(doc);
-            try {
-                FileUtils.writeStringToFile(new File(doc.getName()), toJson);
-            } catch (IOException ex1) {
-                Logger.getLogger(WikiTerm.class.getName()).log(Level.SEVERE, null, ex1);
-            }
+            //save the results to the current dir (denoted with "")
+            Document.saveJsonToDir("", doc);
+
         }
 ```
 When all the work is finished we close the Wikiminer connection, the ehcache is closed when the JVM is closed
