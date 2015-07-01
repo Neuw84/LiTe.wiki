@@ -16,3 +16,5 @@ The main options/arguments are:
 
 ````
 
+The usage of LiTe via the command Line implies the use of the Mapping/Disambiguation process using the Wikiminer, then a valid instance of the Wikiminer must be available with the corresponding processed Wikipedia in the corpus language.
+
