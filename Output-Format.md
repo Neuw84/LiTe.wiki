@@ -8,7 +8,7 @@ An example output of LiTe in JSON format  is shown next:
   "domainTopics": [ { 
       "title": "Local variable",  
       "id": 1718152
-    }]
+    }],
   "topics": [ 
 { "labels": ["computer error"]
  "translations": [],
