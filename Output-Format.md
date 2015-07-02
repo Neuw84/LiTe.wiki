@@ -10,7 +10,7 @@ An example output of LiTe in JSON format  is shown next:
       "id": 1718152
     }],
   "topics": [ 
-{ "labels": ["computer error"]
+{ "labels": ["computer error"],
  "translations": [],
       "definition": "",
       "parentCategories": [
