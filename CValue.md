@@ -3,9 +3,9 @@ The CValue is an algorithm for keyphrase extraction that has good results withou
 The provided filters (the part that uses the POS infomration) are for English using Penn Treebank POS Tags for english and for Spanish using EAGLES tag set. Whether do you use the CValue in another language you must provide your own filters. 
 
 For example for English we could use the Regular Expresion:
-'''shell
+```shell
 Noun|Noun+ 
-'''
+```
 It is denoted that we will generate candidates formed of nouns, such as "Solar System".
 
 
