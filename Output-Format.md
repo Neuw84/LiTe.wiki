@@ -8,16 +8,16 @@ The format of the file is described next:
   "domainTopics": [ { 
       "title": "Local variable",  
       "id": 1718152
-    },...]
+    }]
   "topics": [ 
-{ "labels": ["computer error",...]
- "translations": [....],
-      "definition": "...",
+{ "labels": ["computer error"]
+ "translations": [],
+      "definition": "",
       "parentCategories": [
         {
           "id": 3466562,
           "sourceTitle": "Computer errors"
-        },...
+        },
       ],
       "topic": "error message",
       "sourceTitle": "Error message",
@@ -25,6 +25,6 @@ The format of the file is described next:
       "domainRelatedness": 0.6391197,
       "linksIn": [],
       "linksOut": []
-    },...]
+    }]
 
 ```
