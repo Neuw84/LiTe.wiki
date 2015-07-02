@@ -26,5 +26,5 @@ The format of the file is described next:
       "linksIn": [],
       "linksOut": []
     }]
-
+}
 ```
