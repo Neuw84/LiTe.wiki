@@ -13,8 +13,9 @@ The main options/arguments are:
  -o <arg>    The directory where the results will be stored, by default
              the one where the vm has been launched
  -r <arg>    the location of the lite resources folder
-
 ````
 
 The usage of LiTe via the command Line implies the use of the Mapping/Disambiguation process using the Wikiminer, then a valid instance of the Wikiminer must be available with the corresponding processed Wikipedia in the corpus language.
+
+
 
