@@ -28,4 +28,5 @@ An example output of LiTe in JSON format  is shown next:
     }]
 }
 ```
+The attributes of the JSON are: 
 
