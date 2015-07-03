@@ -31,21 +31,21 @@ An example output of LiTe in JSON format  is shown next:
 The attributes of the JSON are: 
 
 For each document: 
-* knowledgeSource
-* name
-* domainTopics
- *  title
- *  id
-* topics
- *  labels
- *  translations
- *  definition
- *  parentCategories
-   *   id
-   *   sourceTitle
- *  topic
- *  sourceTitle
- *  id
- *  domainRelatedness
- *  linksIn
- *  linksOut
+* knowledgeSource: The knowledge source that is used to map/disambigute the extracted terms
+* name: the name of the processed document
+* domainTopics: a list of important topics in the text's domain (see the reference paper)
+ *  title: the title in the knowledge source of the important topic
+ *  id: the identifier of the important topic in the knowledge source
+* topics: the list of extracted topics
+ *  labels: the different ways of referring to this topic (acronyms etc.)
+ *  translations: the different translations to other languages of this topic
+ *  definition: the definition of the topic extracted from the knowledge base 
+ *  parentCategories: a list of categories that are mapped to this topic (in Wikipedia case)
+  *   id: the unique identifier of the category in Wikipedia
+  *   sourceTitle: the category title
+ *  topic: the extracted topic:
+ *  sourceTitle: the way to referring to this topic in the knowledge base 
+ *  id: the unique identifier of the topic in the knowledge base
+ *  domainRelatedness: the domain relatedness of this topic (float 0 > r > 1)
+ *  linksIn: the articles in wikipedia that link to this topic
+ *  linksOut: the articles in wikipedia that are linked out by this topic
