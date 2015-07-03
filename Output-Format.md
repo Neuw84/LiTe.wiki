@@ -34,18 +34,18 @@ For each document:
 * knowledgeSource
 * name
 * domainTopics
-*  title
-*  id
+ *  title
+ *  id
 * topics
-*  labels
-*  translations
-*  definition
-*  parentCategories
-*    id
-*    sourceTitle
-*  topic
-*  sourceTitle
-*  id
-*  domainRelatedness
-*  linksIn
-*  linksOut
+ *  labels
+ *  translations
+ *  definition
+ *  parentCategories
+  *    id
+  *    sourceTitle
+ *  topic
+ *  sourceTitle
+ *  id
+ *  domainRelatedness
+ *  linksIn
+ *  linksOut
