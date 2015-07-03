@@ -42,7 +42,7 @@ For each document:
  *  definition
  *  parentCategories
    *  id
-   *  sourceTitle
+   *   sourceTitle
  *  topic
  *  sourceTitle
  *  id
