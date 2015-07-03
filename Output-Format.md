@@ -47,5 +47,5 @@ For each document:
  *  sourceTitle: the way to referring to this topic in the knowledge base 
  *  id: the unique identifier of the topic in the knowledge base
  *  domainRelatedness: the domain relatedness of this topic (float 0 > r > 1)
- *  linksIn: the articles in wikipedia that link to this topic
- *  linksOut: the articles in wikipedia that are linked out by this topic
+ *  linksIn: the articles in Wikipedia that link to this topic
+ *  linksOut: the articles in Wikipedia that are linked out by this topic
