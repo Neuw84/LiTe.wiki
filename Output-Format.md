@@ -36,7 +36,7 @@ For each document:
 * domainTopics
 *  title
 *  id
-*topics
+* topics
 *  labels
 *  translations
 *  definition
