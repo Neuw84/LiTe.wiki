@@ -41,7 +41,7 @@ For each document:
  *  translations
  *  definition
  *  parentCategories
-   *  id
+   *   id
    *   sourceTitle
  *  topic
  *  sourceTitle
