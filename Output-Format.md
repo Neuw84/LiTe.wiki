@@ -41,8 +41,8 @@ For each document:
  *  translations: the different translations to other languages of this topic
  *  definition: the definition of the topic extracted from the knowledge base 
  *  parentCategories: a list of categories that are mapped to this topic (in Wikipedia case)
-  * ..id: the unique identifier of the category in Wikipedia
-  * ..sourceTitle: the category title
+..  * ..id: the unique identifier of the category in Wikipedia
+..  * ..sourceTitle: the category title
  *  topic: the extracted topic:
  *  sourceTitle: the way to referring to this topic in the knowledge base 
  *  id: the unique identifier of the topic in the knowledge base
