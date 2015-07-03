@@ -1,6 +1,6 @@
 The standard format used in LiTe is a JSON file, however using the LiTe API one could access to the Document class where all the information is stored. 
 
-The Json file can be easily parsed using http://www.jsonschema2pojo.org/ 
+The Json output can be easily parsed using http://www.jsonschema2pojo.org/ 
 An example output of LiTe in JSON format  is shown next:
 ```json
 {"knowledgeSource": "wikipedia",
@@ -30,3 +30,22 @@ An example output of LiTe in JSON format  is shown next:
 ```
 The attributes of the JSON are: 
 
+For each document: 
+* knowledgeSource
+* name
+* domainTopics
+*  title
+*  id
+*topics
+*  labels
+*  translations
+*  definition
+*  parentCategories
+*    id
+*    sourceTitle
+*  topic
+*  sourceTitle
+*  id
+*  domainRelatedness
+*  linksIn
+*  linksOut
